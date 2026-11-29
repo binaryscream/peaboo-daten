@@ -1,11 +1,11 @@
 """Baut das Offline-Paket für die App Peaboo aus dem Export von Open Food Facts.
 
 Quelle: der tägliche Parquet-Export von Open Food Facts auf Hugging Face
-(openfoodfacts/product-database, food.parquet). Gefiltert werden Produkte, die in Deutschland
-verkauft werden und eine Zutatenliste oder eine vegan/vegetarisch-Einstufung haben.
+(openfoodfacts/product-database, food.parquet). Gefiltert werden Produkte, die in Deutschland,
+Österreich oder der Schweiz verkauft werden und eine Zutatenliste oder eine vegan/vegetarisch-Einstufung haben.
 
 Ausgabe (im Ordner `ausgabe/`):
-  peaboo-de.sqlite.zlib  SQLite-Datenbank, Raw-DEFLATE-komprimiert (in iOS mit Compression/.zlib entpackbar)
+  peaboo-dach.sqlite.zlib  SQLite-Datenbank, Raw-DEFLATE-komprimiert (in iOS mit Compression/.zlib entpackbar)
   stand.json             Stand, Anzahl Produkte, Größen
 
 Jedes Produkt wird als JSON im Format der Open-Food-Facts-API gespeichert ({"status":1,"product":{…}}),
@@ -30,9 +30,9 @@ import zlib
 import duckdb
 
 QUELLE = "https://huggingface.co/datasets/openfoodfacts/product-database/resolve/main/food.parquet"
-LAND = "en:germany"
+LAENDER = ["en:germany", "en:austria", "en:switzerland"]
 AUSGABE = "ausgabe"
-DATENBANK = os.path.join(AUSGABE, "peaboo-de.sqlite")
+DATENBANK = os.path.join(AUSGABE, "peaboo-dach.sqlite")
 PAKET = DATENBANK + ".zlib"
 
 # Nur Siegel, die für die Prüfung zählen (vegan/vegetarisch/laktosefrei).
@@ -126,7 +126,7 @@ def main():
         SELECT code, product_name, brands, ingredients, ingredients_text,
                ingredients_analysis_tags, labels_tags, traces_tags, allergens_tags
         FROM read_parquet('{QUELLE}')
-        WHERE list_contains(countries_tags, '{LAND}')
+        WHERE list_has_any(countries_tags, {LAENDER!r})
           AND code IS NOT NULL
           AND ((ingredients IS NOT NULL AND ingredients <> '[]') OR len(ingredients_analysis_tags) > 0)
     """
@@ -148,7 +148,7 @@ def main():
         print(f"{anzahl} Produkte …", flush=True)
 
     stand = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    db.executemany("INSERT INTO stand VALUES (?, ?)", [("stand", stand), ("anzahl", str(anzahl)), ("land", LAND)])
+    db.executemany("INSERT INTO stand VALUES (?, ?)", [("stand", stand), ("anzahl", str(anzahl)), ("laender", ",".join(LAENDER))])
     db.commit()
     db.execute("VACUUM")
     db.close()
@@ -163,7 +163,7 @@ def main():
     info = {
         "stand": stand,
         "anzahl": anzahl,
-        "land": LAND,
+        "laender": LAENDER,
         "groesse": os.path.getsize(PAKET),
         "groesseEntpackt": os.path.getsize(DATENBANK),
         "datei": os.path.basename(PAKET),

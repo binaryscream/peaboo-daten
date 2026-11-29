@@ -1,24 +1,24 @@
 # Peaboo-Daten
 
-Offline-Paket für die iOS-App **Peaboo**: alle in Deutschland verkauften Produkte aus
+Offline-Paket für die iOS-App **Peaboo**: alle in Deutschland, Österreich und der Schweiz verkauften Produkte aus
 [Open Food Facts](https://world.openfoodfacts.org), die eine Zutatenliste oder eine
 vegan/vegetarisch-Einstufung haben – gekürzt auf das, was Peaboo zum Prüfen braucht.
 
 Download (immer der neueste Stand):
 
-- Paket: `https://github.com/binaryscream/peaboo-daten/releases/download/aktuell/peaboo-de.sqlite.zlib`
+- Paket: `https://github.com/binaryscream/peaboo-daten/releases/download/aktuell/peaboo-dach.sqlite.zlib`
 - Stand und Größe: `https://github.com/binaryscream/peaboo-daten/releases/download/aktuell/stand.json`
 
 ## Wie es gebaut wird
 
 `bauen.py` liest den täglichen Parquet-Export von Open Food Facts
 ([Hugging Face: openfoodfacts/product-database](https://huggingface.co/datasets/openfoodfacts/product-database))
-mit DuckDB, filtert nach `en:germany` und schreibt eine SQLite-Datenbank:
+mit DuckDB, filtert nach `en:germany`, `en:austria` und `en:switzerland` und schreibt eine SQLite-Datenbank:
 
 - Tabelle `produkte(code, daten)`: `daten` ist das Produkt als JSON im Format der Open-Food-Facts-API
   (`{"status":1,"product":{…}}`), einzeln Raw-DEFLATE-komprimiert.
 - Eindeutig pflanzliche Zutaten werden weggelassen (ändern nie ein Urteil); E-Nummern und Alkohol-Hinweise bleiben.
-- Tabelle `stand`: Datum, Anzahl, Land.
+- Tabelle `stand`: Datum, Anzahl, Länder.
 
 Die ganze Datei ist zusätzlich Raw-DEFLATE-komprimiert (`.zlib`, in iOS mit dem Compression-Framework entpackbar).
 
