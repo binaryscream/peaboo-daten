@@ -32,5 +32,5 @@ jobs:
         run: |
           gh release view aktuell >/dev/null 2>&1 || \
             gh release create aktuell --title "Aktuelles Paket" --notes "Wird jede Woche automatisch neu gebaut."
-          gh release upload aktuell ausgabe/peaboo-de.sqlite.zlib ausgabe/stand.json --clobber
+          gh release upload aktuell ausgabe/peaboo-dach.sqlite.zlib ausgabe/stand.json --clobber
           gh release edit aktuell --notes "Stand: $(jq -r .stand ausgabe/stand.json) · $(jq -r .anzahl ausgabe/stand.json) Produkte · Daten: Open Food Facts, Lizenz ODbL"
