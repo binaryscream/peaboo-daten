@@ -1,0 +1,36 @@
+# Baut das Offline-Paket jede Woche neu und stellt es im Release „aktuell“ bereit.
+name: Paket bauen
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # montags 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: DuckDB installieren
+        run: pip install duckdb==2.0.1
+
+      - name: Paket bauen
+        run: python bauen.py
+
+      - name: Im Release „aktuell“ veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view aktuell >/dev/null 2>&1 || \
+            gh release create aktuell --title "Aktuelles Paket" --notes "Wird jede Woche automatisch neu gebaut."
+          gh release upload aktuell ausgabe/peaboo-de.sqlite.zlib ausgabe/stand.json --clobber
+          gh release edit aktuell --notes "Stand: $(jq -r .stand ausgabe/stand.json) · $(jq -r .anzahl ausgabe/stand.json) Produkte · Daten: Open Food Facts, Lizenz ODbL"
