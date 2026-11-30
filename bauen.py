@@ -112,11 +112,33 @@ def produkt_json(zeile):
     return code, packer.compress(roh) + packer.flush()
 
 
+def suchen(quelle, codes):
+    """Fehlersuche: Warum ist ein Produkt (nicht) im Paket?"""
+    con = duckdb.connect()
+    con.sql("INSTALL httpfs; LOAD httpfs;")
+    zeilen = con.execute(f"""
+        SELECT code, countries_tags, length(ingredients) AS zutaten_laenge, ingredients_analysis_tags,
+               last_modified_t, list_has_any(countries_tags, {LAENDER!r}) AS land_passt
+        FROM read_parquet('{quelle}') WHERE code IN ({",".join("?" * len(codes))})
+    """, codes).fetchall()
+    gefunden = {z[0] for z in zeilen}
+    for z in zeilen:
+        print(f"{z[0]}: Länder={z[1]} | Zutaten-JSON={z[2]} Zeichen | Analyse={z[3]} | geändert={z[4]} | Land passt={z[5]}")
+    for code in codes:
+        if code not in gefunden:
+            print(f"{code}: nicht im Export")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--probe", type=int, help="nur so viele Produkte (zum Testen)")
     parser.add_argument("--quelle", default=QUELLE, help="Pfad oder URL der food.parquet")
+    parser.add_argument("--suche", help="Barcodes (kommagetrennt): zeigen, wie sie im Export stehen, kein Paket bauen")
     args = parser.parse_args()
+
+    if args.suche:
+        suchen(args.quelle, [c.strip() for c in args.suche.split(",") if c.strip()])
+        return
 
     os.makedirs(AUSGABE, exist_ok=True)
     for datei in (DATENBANK, PAKET):
