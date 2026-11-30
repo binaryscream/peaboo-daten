@@ -1,3 +1,4 @@
 ausgabe/
 __pycache__/
 .DS_Store
+food.parquet

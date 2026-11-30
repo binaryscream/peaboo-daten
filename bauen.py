@@ -16,7 +16,9 @@ Eindeutig pflanzliche Zutaten (Open Food Facts: vegan und vegetarisch „yes“)
 nie ein Urteil. Ausnahmen: E-Nummern und Alkohol-Hinweise, für die Peaboo eigene Regeln hat. Bleibt keine
 Zutat übrig, steht ein Platzhalter `peaboo:rest-pflanzlich` drin (wie in der App beim Foto-Lesen).
 
-Aufruf:  python bauen.py               (komplett, für den automatischen Lauf)
+Aufruf:  python bauen.py --quelle food.parquet   (lokale Kopie, so macht es der automatische Lauf)
+         python bauen.py               (liest direkt von Hugging Face – nur für kleine Proben,
+                                        bei vollen Läufen drosselt Hugging Face die vielen Teilabfragen)
          python bauen.py --probe 3000  (nur die ersten 3000 passenden Produkte, zum Testen)
 """
 
@@ -113,6 +115,7 @@ def produkt_json(zeile):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--probe", type=int, help="nur so viele Produkte (zum Testen)")
+    parser.add_argument("--quelle", default=QUELLE, help="Pfad oder URL der food.parquet")
     args = parser.parse_args()
 
     os.makedirs(AUSGABE, exist_ok=True)
@@ -125,7 +128,7 @@ def main():
     abfrage = f"""
         SELECT code, product_name, brands, ingredients, ingredients_text,
                ingredients_analysis_tags, labels_tags, traces_tags, allergens_tags
-        FROM read_parquet('{QUELLE}')
+        FROM read_parquet('{args.quelle}')
         WHERE list_has_any(countries_tags, {LAENDER!r})
           AND code IS NOT NULL
           AND ((ingredients IS NOT NULL AND ingredients <> '[]') OR len(ingredients_analysis_tags) > 0)

@@ -11,7 +11,8 @@ Download (immer der neueste Stand):
 
 ## Wie es gebaut wird
 
-`bauen.py` liest den täglichen Parquet-Export von Open Food Facts
+`bauen.py` liest den täglichen Parquet-Export von Open Food Facts (der Job lädt ihn vorher am Stück herunter,
+weil Hugging Face viele Teilabfragen drosselt)
 ([Hugging Face: openfoodfacts/product-database](https://huggingface.co/datasets/openfoodfacts/product-database))
 mit DuckDB, filtert nach `en:germany`, `en:austria` und `en:switzerland` und schreibt eine SQLite-Datenbank:
 
@@ -32,7 +33,8 @@ Lokal testen:
 
 ```bash
 pip install duckdb
-python bauen.py --probe 3000
+python bauen.py --probe 3000                          # Probe direkt von Hugging Face
+python bauen.py --quelle food.parquet                 # komplett aus einer lokalen Kopie
 ```
 
 ## Lizenz
