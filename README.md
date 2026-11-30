@@ -11,30 +11,35 @@ Download (immer der neueste Stand):
 
 ## Wie es gebaut wird
 
-`bauen.py` liest den täglichen Parquet-Export von Open Food Facts (der Job lädt ihn vorher am Stück herunter,
-weil Hugging Face viele Teilabfragen drosselt)
-([Hugging Face: openfoodfacts/product-database](https://huggingface.co/datasets/openfoodfacts/product-database))
-mit DuckDB, filtert nach `en:germany`, `en:austria` und `en:switzerland` und schreibt eine SQLite-Datenbank:
+`bauen.py` liest den nächtlichen Gesamtexport von Open Food Facts
+(`https://static.openfoodfacts.org/data/openfoodfacts-products.jsonl.gz`, ~14 GB gepackt) als Datenstrom
+von stdin, nimmt alle Produkte mit `en:germany`, `en:austria` oder `en:switzerland` und schreibt eine
+SQLite-Datenbank:
 
 - Tabelle `produkte(code, daten)`: `daten` ist das Produkt als JSON im Format der Open-Food-Facts-API
   (`{"status":1,"product":{…}}`), einzeln Raw-DEFLATE-komprimiert.
+- Auch Produkte ohne Zutatenliste (dann nur Name, Marke, Siegel, Allergene).
 - Eindeutig pflanzliche Zutaten werden weggelassen (ändern nie ein Urteil); E-Nummern und Alkohol-Hinweise bleiben.
 - Tabelle `stand`: Datum, Anzahl, Länder.
 
 Die ganze Datei ist zusätzlich Raw-DEFLATE-komprimiert (`.zlib`, in iOS mit dem Compression-Framework entpackbar).
+Bei weniger als 50.000 Produkten bricht das Skript ab, statt ein unvollständiges Paket zu veröffentlichen.
+
+Früher kam die Quelle aus dem Parquet-Export auf Hugging Face – der war aber unvollständig
+(von 9 Stichproben mit Zutatenliste fehlten 5).
 
 Der GitHub-Actions-Job `.github/workflows/paket.yml` läuft jeden Montag und ersetzt die Dateien im Release
-`aktuell`. Manuell starten: Actions → „Paket bauen“ → „Run workflow“.
+`aktuell`. Manuell starten: Actions → „Paket bauen“ → „Run workflow“. Mit der Eingabe „suche“ (Barcodes,
+kommagetrennt) zeigt er stattdessen nur, wie diese Produkte im Export stehen.
 
 Hinweis: GitHub pausiert zeitgesteuerte Jobs, wenn ein Repo 60 Tage lang keine Commits bekommt. Dann den Job
 einmal manuell starten oder einen Commit machen.
 
-Lokal testen:
+Lokal testen (nur der Anfang des Exports):
 
 ```bash
-pip install duckdb
-python bauen.py --probe 3000                          # Probe direkt von Hugging Face
-python bauen.py --quelle food.parquet                 # komplett aus einer lokalen Kopie
+curl -sL -r 0-120000000 https://static.openfoodfacts.org/data/openfoodfacts-products.jsonl.gz \
+  | gzip -dc 2>/dev/null | python bauen.py --probe 3000
 ```
 
 ## Lizenz

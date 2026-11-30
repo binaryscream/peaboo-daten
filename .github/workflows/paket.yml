@@ -25,26 +25,25 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: DuckDB installieren
-        run: pip install duckdb==2.0.1
-
-      # Einmal am Stück laden statt tausender Teilabfragen – sonst drosselt Hugging Face (HTTP 429).
-      - name: Export von Open Food Facts laden
-        run: |
-          curl -L --fail --retry 5 --retry-delay 30 --retry-all-errors -C - \
-            -o food.parquet \
-            https://huggingface.co/datasets/openfoodfacts/product-database/resolve/main/food.parquet
-          ls -lh food.parquet
-
+      # Offizieller Gesamtexport von Open Food Facts (~14 GB gepackt), als Datenstrom verarbeitet –
+      # landet nie komplett auf der Platte. (Der Hugging-Face-Export war unvollständig.)
       - name: Barcodes im Export suchen
         if: ${{ inputs.suche != '' && inputs.suche != null }}
         env:
           SUCHE: ${{ inputs.suche }}
-        run: python bauen.py --quelle food.parquet --suche "$SUCHE"
+        run: |
+          set -o pipefail
+          curl -sSL --fail -A "Peaboo-Daten/1.0 (+https://github.com/binaryscream/peaboo-daten)" \
+            https://static.openfoodfacts.org/data/openfoodfacts-products.jsonl.gz \
+            | gzip -dc | python bauen.py --suche "$SUCHE"
 
       - name: Paket bauen
         if: ${{ inputs.suche == '' || inputs.suche == null }}
-        run: python bauen.py --quelle food.parquet
+        run: |
+          set -o pipefail
+          curl -sSL --fail -A "Peaboo-Daten/1.0 (+https://github.com/binaryscream/peaboo-daten)" \
+            https://static.openfoodfacts.org/data/openfoodfacts-products.jsonl.gz \
+            | gzip -dc | python bauen.py
 
       - name: Im Release „aktuell“ veröffentlichen
         if: ${{ inputs.suche == '' || inputs.suche == null }}
