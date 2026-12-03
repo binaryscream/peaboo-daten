@@ -47,6 +47,14 @@
         {
           "titel": "Weitere Länder",
           "text": "Offline-Paket und Regeln für weitere Länder."
+        },
+        {
+          "titel": "Eigene Akzentfarbe",
+          "text": "Die Hauptfarbe der App selbst wählen – statt Grün z. B. Blau, Lila oder Orange."
+        },
+        {
+          "titel": "Weitere App-Icons",
+          "text": "Mehrere Icons zur Auswahl in den Einstellungen."
         }
       ]
     },
