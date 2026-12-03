@@ -3,45 +3,89 @@
   "einleitung": "Woran wir arbeiten und was geplant ist. Wünsche und Ideen gern im Discord.",
   "abschnitte": [
     {
-      "titel": "Kommt im nächsten Update",
-      "symbol": "shippingbox",
-      "eintraege": [
-        { "titel": "Siegel mit Logo", "text": "V-Label, Vegan-Blume, EU-Bio und mehr: beim Anlegen und Ergänzen auswählbar und in der Produktübersicht als Logo sichtbar." },
-        { "titel": "Kosmetik-Hinweis", "text": "Shampoo, Zahnpasta & Co. bekommen einen Hinweis statt eines unzuverlässigen Urteils." },
-        { "titel": "Genauere Foto-Prüfung", "text": "„Zahnfleisch“ ist kein Fleisch, und „ohne Gelatine“ oder „milchfrei“ zählen nicht mehr als Zutat." },
-        { "titel": "Roadmap in der App", "text": "Diese Übersicht – direkt unter Einstellungen → Community." }
-      ]
-    },
-    {
       "titel": "Als Nächstes geplant",
       "symbol": "hammer",
       "eintraege": [
-        { "titel": "Wein & Bier", "text": "Hinweis, dass die Klärung (z. B. mit Gelatine oder Fischblase) nicht auf dem Etikett steht, und ein Knopf zum Nachsehen bei Barnivore." },
-        { "titel": "Merkliste „geht klar“", "text": "Erprobte Produkte schnell wiederfinden – als Einkaufshilfe." },
-        { "titel": "Eigene Einstufung", "text": "Ein Produkt für dich als „passt“ oder „passt nicht“ markieren, mit Notiz." },
-        { "titel": "Englische Version", "text": "Peaboo auf Englisch, für Freunde und Familie ohne Deutsch." }
+        {
+          "titel": "Wein & Bier",
+          "text": "Hinweis, dass die Klärung (z. B. mit Gelatine oder Fischblase) nicht auf dem Etikett steht, und ein Knopf zum Nachsehen bei Barnivore."
+        },
+        {
+          "titel": "Merkliste „geht klar“",
+          "text": "Erprobte Produkte schnell wiederfinden – als Einkaufshilfe."
+        },
+        {
+          "titel": "Eigene Einstufung",
+          "text": "Ein Produkt für dich als „passt“ oder „passt nicht“ markieren, mit Notiz."
+        },
+        {
+          "titel": "Englische Version",
+          "text": "Peaboo auf Englisch, für Freunde und Familie ohne Deutsch."
+        }
       ]
     },
     {
       "titel": "Ideen für später",
       "symbol": "lightbulb",
       "eintraege": [
-        { "titel": "Kosmetik prüfen", "text": "Mit der Schwester-Datenbank Open Beauty Facts und eigenen Regeln für Kosmetik-Zutaten (Lanolin, Bienenwachs, Karmin …)." },
-        { "titel": "Barnivore-Daten direkt in der App", "text": "Vegan-Status von Wein, Bier und Spirituosen mit Herstellerantwort – nach Absprache mit Barnivore." },
-        { "titel": "Mehrere Profile", "text": "„Für wen kaufe ich ein?“ – z. B. für Gäste, Partner oder ein Kind mit Allergie." },
-        { "titel": "Pflanzliche Alternativen", "text": "Bei „passt nicht“ passende Produkte aus derselben Kategorie vorschlagen." },
-        { "titel": "Weitere Länder", "text": "Offline-Paket und Regeln für weitere Länder." }
+        {
+          "titel": "Kosmetik prüfen",
+          "text": "Mit der Schwester-Datenbank Open Beauty Facts und eigenen Regeln für Kosmetik-Zutaten (Lanolin, Bienenwachs, Karmin …)."
+        },
+        {
+          "titel": "Barnivore-Daten direkt in der App",
+          "text": "Vegan-Status von Wein, Bier und Spirituosen mit Herstellerantwort – nach Absprache mit Barnivore."
+        },
+        {
+          "titel": "Mehrere Profile",
+          "text": "„Für wen kaufe ich ein?“ – z. B. für Gäste, Partner oder ein Kind mit Allergie."
+        },
+        {
+          "titel": "Pflanzliche Alternativen",
+          "text": "Bei „passt nicht“ passende Produkte aus derselben Kategorie vorschlagen."
+        },
+        {
+          "titel": "Weitere Länder",
+          "text": "Offline-Paket und Regeln für weitere Länder."
+        }
       ]
     },
     {
       "titel": "Zuletzt erledigt",
       "symbol": "checkmark.circle",
       "eintraege": [
-        { "titel": "Suchen", "text": "Produkte nach Name, Marke oder Barcode-Nummer finden." },
-        { "titel": "Aktualisieren und Datenherkunft", "text": "Unvollständige Produkte nachladen; unter dem Urteil steht, woher die Daten stammen." },
-        { "titel": "Produkte anlegen und ergänzen", "text": "Fehlende Produkte und Angaben direkt an Open Food Facts senden." },
-        { "titel": "Offline-Paket", "text": "Über 500.000 Produkte aus Deutschland, Österreich und der Schweiz – auch ohne Netz." },
-        { "titel": "Allergien und Filter", "text": "14 EU-Allergene, Laktose, Palmöl und Alkohol." }
+        {
+          "titel": "Siegel mit Logo",
+          "text": "V-Label, Vegan-Blume, EU-Bio und mehr: beim Anlegen und Ergänzen auswählbar und in der Produktübersicht als Logo sichtbar."
+        },
+        {
+          "titel": "Kosmetik-Hinweis",
+          "text": "Shampoo, Zahnpasta & Co. bekommen einen Hinweis statt eines unzuverlässigen Urteils."
+        },
+        {
+          "titel": "Genauere Foto-Prüfung",
+          "text": "„Zahnfleisch“ ist kein Fleisch, und „ohne Gelatine“ oder „milchfrei“ zählen nicht mehr als Zutat."
+        },
+        {
+          "titel": "Roadmap in der App",
+          "text": "Diese Übersicht – direkt unter Einstellungen → Community."
+        },
+        {
+          "titel": "Neu laden im Verlauf",
+          "text": "Pfeil oben rechts holt die neuesten Daten von Open Food Facts – z. B. nach dem Ergänzen eines Siegels."
+        },
+        {
+          "titel": "Suchen",
+          "text": "Produkte nach Name, Marke oder Barcode-Nummer finden."
+        },
+        {
+          "titel": "Aktualisieren und Datenherkunft",
+          "text": "Unvollständige Produkte nachladen; unter dem Urteil steht, woher die Daten stammen."
+        },
+        {
+          "titel": "Produkte anlegen und ergänzen",
+          "text": "Fehlende Produkte und Angaben direkt an Open Food Facts senden."
+        }
       ]
     }
   ]
