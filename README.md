@@ -48,3 +48,10 @@ curl -sL -r 0-120000000 https://static.openfoodfacts.org/data/openfoodfacts-prod
   Einzelne Inhalte: [Database Contents License](https://opendatacommons.org/licenses/dbcl/1-0/).
   Das Paket ist eine abgeleitete Datenbank und steht ebenfalls unter ODbL.
 - **Skript und Job:** MIT, siehe `LICENSE`.
+
+## Roadmap
+
+`docs/roadmap.json` ist die Roadmap der App: Die App lädt sie (Einstellungen → Community → Roadmap) und
+`docs/roadmap.html` zeigt sie im Web an (https://binaryscream.github.io/peaboo-daten/roadmap.html).
+Ändern = diese Datei bearbeiten und committen, kein App-Update nötig. Aufbau: `stand` (Datum), `einleitung`,
+`abschnitte` mit `titel`, `symbol` (SF-Symbol-Name für die App) und `eintraege` (`titel`, `text`).
