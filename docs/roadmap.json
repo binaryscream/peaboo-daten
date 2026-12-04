@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-03",
+  "stand": "2026-12-04",
   "einleitung": "Woran wir arbeiten und was geplant ist. Wünsche und Ideen gern im Discord.",
   "abschnitte": [
     {
@@ -29,8 +29,12 @@
       "symbol": "lightbulb",
       "eintraege": [
         {
-          "titel": "Kosmetik prüfen",
-          "text": "Mit der Schwester-Datenbank Open Beauty Facts und eigenen Regeln für Kosmetik-Zutaten (Lanolin, Bienenwachs, Karmin …)."
+          "titel": "Kosmetik und Haushalt prüfen",
+          "text": "Shampoo, Creme, Spülmittel & Co. mit den Schwester-Datenbanken Open Beauty Facts und Open Products Facts und eigenen Regeln für tierische Inhaltsstoffe (Lanolin, Bienenwachs, Karmin …)."
+        },
+        {
+          "titel": "Tierversuchsfrei",
+          "text": "Bei Kosmetik und Haushaltsprodukten anzeigen, ob sie laut Siegel (Leaping Bunny, PETA-Hase …) tierversuchsfrei sind – und diese Siegel beim Ergänzen ankreuzen können."
         },
         {
           "titel": "Barnivore-Daten direkt in der App",
