@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-04",
+  "stand": "2026-12-05",
   "einleitung": "Woran wir arbeiten und was geplant ist. Wünsche und Ideen gern im Discord.",
   "abschnitte": [
     {
@@ -29,12 +29,20 @@
       "symbol": "lightbulb",
       "eintraege": [
         {
-          "titel": "Kosmetik und Haushalt prüfen",
-          "text": "Shampoo, Creme, Spülmittel & Co. mit den Schwester-Datenbanken Open Beauty Facts und Open Products Facts und eigenen Regeln für tierische Inhaltsstoffe (Lanolin, Bienenwachs, Karmin …)."
+          "titel": "Kosmetik prüfen",
+          "text": "Shampoo, Creme & Co. über die Schwester-Datenbank Open Beauty Facts – mit eigenen Regeln für die INCI-Namen auf der Packung (Cera Alba = Bienenwachs, Lanolin, CI 75470 = Karmin …) und Prüfung per Foto der Inhaltsstoffe."
         },
         {
           "titel": "Tierversuchsfrei",
-          "text": "Bei Kosmetik und Haushaltsprodukten anzeigen, ob sie laut Siegel (Leaping Bunny, PETA-Hase …) tierversuchsfrei sind – und diese Siegel beim Ergänzen ankreuzen können."
+          "text": "Bei Kosmetik und Haushaltsprodukten anzeigen, ob sie laut Siegel (Leaping Bunny, PETA-Hase …) tierversuchsfrei sind, diese Siegel beim Ergänzen ankreuzen – und ein Knopf „Bei PETA nachsehen“ für die Marke."
+        },
+        {
+          "titel": "Tierversuchs-Listen in der App",
+          "text": "Die Markenlisten von PETA oder Leaping Bunny direkt in Peaboo – nach Absprache mit den Organisationen."
+        },
+        {
+          "titel": "Haushaltsprodukte",
+          "text": "Spülmittel, Waschmittel & Co. über Open Products Facts: Siegel anzeigen und Inhaltsstoffe per Foto prüfen. Ein sicheres Urteil gibt es hier seltener, weil Inhaltsstoffe oft nur teilweise angegeben sind."
         },
         {
           "titel": "Barnivore-Daten direkt in der App",
