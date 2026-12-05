@@ -89,6 +89,9 @@ def zutaten_kuerzen(zutaten):
     return ergebnis
 
 
+GETRAENKE_KATEGORIEN = {"en:wines", "en:beers", "en:ciders"}
+
+
 def liste(wert):
     return [w for w in wert if isinstance(w, str)] if isinstance(wert, list) else []
 
@@ -108,6 +111,8 @@ def produkt_eintrag(p):
         "labels_tags": [s for s in liste(p.get("labels_tags")) if any(b in s for b in SIEGEL_BEGRIFFE)],
         "traces_tags": liste(p.get("traces_tags")),
         "allergens_tags": liste(p.get("allergens_tags")),
+        # Nur die Getränkearten, für die die App einen Hinweis zeigt (Klärung mit Gelatine/Fischblase).
+        "categories_tags": [k for k in liste(p.get("categories_tags")) if k in GETRAENKE_KATEGORIEN],
     }
     produkt = {k: v for k, v in produkt.items() if v not in (None, [], "")}
     if not produkt:
