@@ -3,8 +3,8 @@
   "einleitung": "Woran wir arbeiten und was geplant ist. Wünsche und Ideen gern im Discord.",
   "abschnitte": [
     {
-      "titel": "Als Nächstes geplant",
-      "symbol": "hammer",
+      "titel": "In der nächsten Version",
+      "symbol": "shippingbox",
       "eintraege": [
         {
           "titel": "Wein & Bier",
@@ -12,12 +12,22 @@
         },
         {
           "titel": "Merkliste „geht klar“",
-          "text": "Erprobte Produkte schnell wiederfinden – als Einkaufshilfe."
+          "text": "Erprobte Produkte mit einem Stern merken und im Verlauf über den Filter „Gemerkt“ schnell wiederfinden – als Einkaufshilfe."
         },
         {
           "titel": "Eigene Einstufung",
-          "text": "Ein Produkt für dich als „passt“ oder „passt nicht“ markieren, mit Notiz."
+          "text": "Ein Produkt für dich als „passt“ oder „passt nicht“ markieren, mit Notiz – steht neben dem Urteil von Peaboo. Lässt sich in den Einstellungen ausblenden."
         },
+        {
+          "titel": "Klarere Spuren-Einstellung",
+          "text": "Der Schalter heißt jetzt „Spuren tierischer Zutaten als unklar werten“ – Spuren deiner Allergien stellst du getrennt ein."
+        }
+      ]
+    },
+    {
+      "titel": "Als Nächstes geplant",
+      "symbol": "hammer",
+      "eintraege": [
         {
           "titel": "Englische Version",
           "text": "Peaboo auf Englisch, für Freunde und Familie ohne Deutsch."
