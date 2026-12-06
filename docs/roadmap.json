@@ -1,29 +1,7 @@
 {
-  "stand": "2026-12-05",
+  "stand": "2026-12-06",
   "einleitung": "Woran wir arbeiten und was geplant ist. Wünsche und Ideen gern im Discord.",
   "abschnitte": [
-    {
-      "titel": "In der nächsten Version",
-      "symbol": "shippingbox",
-      "eintraege": [
-        {
-          "titel": "Wein & Bier",
-          "text": "Hinweis, dass die Klärung (z. B. mit Gelatine oder Fischblase) nicht auf dem Etikett steht, und ein Knopf zum Nachsehen bei Barnivore."
-        },
-        {
-          "titel": "Merkliste „geht klar“",
-          "text": "Erprobte Produkte mit einem Stern merken und im Verlauf über den Filter „Gemerkt“ schnell wiederfinden – als Einkaufshilfe."
-        },
-        {
-          "titel": "Eigene Einstufung",
-          "text": "Ein Produkt für dich als „passt“ oder „passt nicht“ markieren, mit Notiz – steht neben dem Urteil von Peaboo. Lässt sich in den Einstellungen ausblenden."
-        },
-        {
-          "titel": "Klarere Spuren-Einstellung",
-          "text": "Der Schalter heißt jetzt „Spuren tierischer Zutaten als unklar werten“ – Spuren deiner Allergien stellst du getrennt ein."
-        }
-      ]
-    },
     {
       "titel": "Als Nächstes geplant",
       "symbol": "hammer",
@@ -88,6 +66,26 @@
       "titel": "Zuletzt erledigt",
       "symbol": "checkmark.circle",
       "eintraege": [
+        {
+          "titel": "Genauere Prüfung",
+          "text": "Alle Regeln gegen die komplette Zutatenliste von Open Food Facts abgeglichen: Käse, Hühnerei, Ziegenmilch, Molkenpermeat und viele weitere Zutaten werden jetzt richtig eingestuft, die Foto-Prüfung kennt rund 200 Begriffe mehr."
+        },
+        {
+          "titel": "Wein & Bier",
+          "text": "Hinweis, dass die Klärung (z. B. mit Gelatine oder Fischblase) nicht auf dem Etikett steht, und ein Knopf zum Nachsehen bei Barnivore."
+        },
+        {
+          "titel": "Merkliste „geht klar“",
+          "text": "Erprobte Produkte mit einem Stern merken und im Verlauf über den Filter „Gemerkt“ schnell wiederfinden – als Einkaufshilfe."
+        },
+        {
+          "titel": "Eigene Einstufung",
+          "text": "Ein Produkt für dich als „passt“ oder „passt nicht“ markieren, mit Notiz – steht neben dem Urteil von Peaboo. Lässt sich in den Einstellungen ausblenden."
+        },
+        {
+          "titel": "Klarere Spuren-Einstellung",
+          "text": "Der Schalter heißt jetzt „Spuren tierischer Zutaten als unklar werten“ – Spuren deiner Allergien stellst du getrennt ein."
+        },
         {
           "titel": "Siegel mit Logo",
           "text": "V-Label, Vegan-Blume, EU-Bio und mehr: beim Anlegen und Ergänzen auswählbar und in der Produktübersicht als Logo sichtbar."
