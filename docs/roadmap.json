@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-06",
+  "stand": "2026-12-07",
   "einleitung": "Woran wir arbeiten und was geplant ist. Wünsche und Ideen gern im Discord.",
   "abschnitte": [
     {
@@ -66,6 +66,10 @@
       "titel": "Zuletzt erledigt",
       "symbol": "checkmark.circle",
       "eintraege": [
+        {
+          "titel": "Richtige Gründe",
+          "text": "Kollagen (Rind), Gelatine (Schwein) oder Naturdarm (Schaf) heißen nicht mehr „Rindfleisch“ oder „Schweinefleisch“, sondern das, was sie sind. Kakaobutter, Kokosnussfleisch und Blutorange gelten nicht mehr als tierisch, und Hinweise wie „Kann Spuren von Milch enthalten“ werden nicht mehr als Zutat gelesen."
+        },
         {
           "titel": "Genauere Prüfung",
           "text": "Alle Regeln gegen die komplette Zutatenliste von Open Food Facts abgeglichen: Käse, Hühnerei, Ziegenmilch, Molkenpermeat und viele weitere Zutaten werden jetzt richtig eingestuft, die Foto-Prüfung kennt rund 200 Begriffe mehr."
