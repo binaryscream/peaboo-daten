@@ -67,6 +67,10 @@
       "symbol": "checkmark.circle",
       "eintraege": [
         {
+          "titel": "Bessere Bedienungshilfen",
+          "text": "VoiceOver liest Urteil, Gründe und Allergien verständlich vor, Knöpfe und Textfelder haben Namen. Bei sehr großer Schrift ordnen sich Ergebnis, Verlauf, Suche und Formular neu an, statt Text abzuschneiden. Die Suche im Verlauf findet auch ohne Akzente. Kommt mit dem nächsten Build."
+        },
+        {
           "titel": "Zutatenliste senden und flüssiger Verlauf",
           "text": "Eine korrigierte Zutatenliste geht jetzt vollständig an Open Food Facts – bisher blieb bei Listen mit „Herkunft Zutaten: EU/Nicht-EU“ nur der Schlusssatz übrig. Der Verlauf scrollt flüssiger."
         },
