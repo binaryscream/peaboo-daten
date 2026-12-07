@@ -67,6 +67,10 @@
       "symbol": "checkmark.circle",
       "eintraege": [
         {
+          "titel": "Zutatenliste senden und flüssiger Verlauf",
+          "text": "Eine korrigierte Zutatenliste geht jetzt vollständig an Open Food Facts – bisher blieb bei Listen mit „Herkunft Zutaten: EU/Nicht-EU“ nur der Schlusssatz übrig. Der Verlauf scrollt flüssiger."
+        },
+        {
           "titel": "Richtige Gründe",
           "text": "Kollagen (Rind), Gelatine (Schwein) oder Naturdarm (Schaf) heißen nicht mehr „Rindfleisch“ oder „Schweinefleisch“, sondern das, was sie sind. Kakaobutter, Kokosnussfleisch und Blutorange gelten nicht mehr als tierisch, und Hinweise wie „Kann Spuren von Milch enthalten“ werden nicht mehr als Zutat gelesen."
         },
