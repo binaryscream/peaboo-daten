@@ -53,10 +53,6 @@
           "text": "Offline-Paket und Regeln für weitere Länder."
         },
         {
-          "titel": "Eigene Akzentfarbe",
-          "text": "Die Hauptfarbe der App selbst wählen – statt Grün z. B. Blau, Lila oder Orange."
-        },
-        {
           "titel": "Weitere App-Icons",
           "text": "Mehrere Icons zur Auswahl in den Einstellungen."
         }
@@ -66,6 +62,10 @@
       "titel": "Zuletzt erledigt",
       "symbol": "checkmark.circle",
       "eintraege": [
+        {
+          "titel": "Eigene Akzentfarbe und „Farbenfroh“",
+          "text": "Die Hauptfarbe der App selbst wählen: Grün, Blau, Rot, Gelb, Orange, Lila, Pink oder Türkis. Mit „Farbenfroh“ bekommt jede Zeile ein eigenes farbiges Symbol, wie in den iOS-Einstellungen. Die Farben des Urteils bleiben gleich. Kommt mit dem nächsten Build."
+        },
         {
           "titel": "Bessere Bedienungshilfen",
           "text": "VoiceOver liest Urteil, Gründe und Allergien verständlich vor, Knöpfe und Textfelder haben Namen. Bei sehr großer Schrift ordnen sich Ergebnis, Verlauf, Suche und Formular neu an, statt Text abzuschneiden. Die Suche im Verlauf findet auch ohne Akzente. Kommt mit dem nächsten Build."
