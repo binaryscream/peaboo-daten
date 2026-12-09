@@ -17,10 +17,6 @@
       "symbol": "lightbulb",
       "eintraege": [
         {
-          "titel": "Tierversuchsfrei",
-          "text": "Bei Kosmetik und Haushaltsprodukten anzeigen, ob sie laut Siegel (Leaping Bunny, PETA-Hase …) tierversuchsfrei sind, diese Siegel beim Ergänzen ankreuzen – und ein Knopf „Bei PETA nachsehen“ für die Marke."
-        },
-        {
           "titel": "Tierversuchs-Listen in der App",
           "text": "Die Markenlisten von PETA oder Leaping Bunny direkt in Peaboo – nach Absprache mit den Organisationen."
         },
@@ -58,6 +54,10 @@
       "titel": "Zuletzt erledigt",
       "symbol": "checkmark.circle",
       "eintraege": [
+        {
+          "titel": "Tierversuchsfrei",
+          "text": "Bei Kosmetik zeigt Peaboo, ob ein Tierversuchsfrei-Siegel (Leaping Bunny, PETA-Hase) oder eine solche Aufschrift eingetragen ist. Diese Siegel kannst du beim Ergänzen ankreuzen, und mit „Marke bei PETA nachsehen“ prüfst du die Marke."
+        },
         {
           "titel": "Kosmetik prüfen",
           "text": "Shampoo, Creme & Co. kommen aus der Schwester-Datenbank Open Beauty Facts. Eigene Regeln erkennen INCI-Namen wie Cera Alba (Bienenwachs), Lanolin, CI 75470 (Karmin), Keratin oder Kollagen – auch auf einem Foto der Inhaltsstoffe. Fehlende Angaben ergänzt du direkt in Peaboo, neue Produkte legst du dort an."
