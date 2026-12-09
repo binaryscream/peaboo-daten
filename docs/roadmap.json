@@ -1,15 +1,11 @@
 {
-  "stand": "2026-12-07",
+  "stand": "2026-12-09",
   "einleitung": "Woran wir arbeiten und was geplant ist. Wünsche und Ideen gern im Discord.",
   "abschnitte": [
     {
       "titel": "Als Nächstes geplant",
       "symbol": "hammer",
       "eintraege": [
-        {
-          "titel": "Kosmetik prüfen",
-          "text": "Shampoo, Creme & Co. über die Schwester-Datenbank Open Beauty Facts – mit eigenen Regeln für die INCI-Namen auf der Packung (Cera Alba = Bienenwachs, Lanolin, CI 75470 = Karmin …) und Prüfung per Foto der Inhaltsstoffe."
-        },
         {
           "titel": "Englische Version",
           "text": "Peaboo auf Englisch, für Freunde und Familie ohne Deutsch."
@@ -62,6 +58,10 @@
       "titel": "Zuletzt erledigt",
       "symbol": "checkmark.circle",
       "eintraege": [
+        {
+          "titel": "Kosmetik prüfen",
+          "text": "Shampoo, Creme & Co. kommen aus der Schwester-Datenbank Open Beauty Facts. Eigene Regeln erkennen INCI-Namen wie Cera Alba (Bienenwachs), Lanolin, CI 75470 (Karmin), Keratin oder Kollagen – auch auf einem Foto der Inhaltsstoffe."
+        },
         {
           "titel": "Eigene Akzentfarbe und „Farbenfroh“",
           "text": "Die Hauptfarbe der App selbst wählen: Grün, Blau, Rot, Gelb, Orange, Lila, Pink oder Türkis. Mit „Farbenfroh“ bekommt jede Zeile ein eigenes farbiges Symbol, wie in den iOS-Einstellungen. Die Farben des Urteils bleiben gleich."
