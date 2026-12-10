@@ -4,7 +4,7 @@ title: Datenschutzerklärung – Peaboo
 
 # Datenschutzerklärung für die App Peaboo
 
-Stand: 1. Dezember 2026
+Stand: 10. Dezember 2026
 
 ## Verantwortlicher
 
@@ -23,14 +23,16 @@ nur in den unten beschriebenen Fällen.
 
 ## Welche Daten wann übertragen werden
 
-### Produkt nachschlagen (Open Food Facts)
+### Produkt nachschlagen (Open Food Facts, Open Beauty Facts)
 
 Wenn du einen Barcode scannst oder eintippst, fragt Peaboo die Produktdaten bei **Open Food Facts** ab, einer
-freien, gemeinnützigen Lebensmitteldatenbank (Open Food Facts, Frankreich). Übertragen wird **nur der Barcode**.
+freien, gemeinnützigen Lebensmitteldatenbank (Open Food Facts, Frankreich). Ist das Produkt Kosmetik, fragt
+Peaboo zusätzlich bei **Open Beauty Facts** an, der Kosmetik-Datenbank desselben Vereins. Übertragen wird
+**nur der Barcode**, bei der Suche nach Namen dein Suchbegriff.
 Wie bei jedem Abruf im Internet erhält der Server dabei technisch deine IP-Adresse. Peaboo selbst speichert
 davon nichts. Siehe die [Datenschutzerklärung von Open Food Facts](https://world.openfoodfacts.org/privacy).
 
-Produktfotos in der App werden direkt von den Servern von Open Food Facts geladen.
+Produktfotos und Siegel-Logos in der App werden direkt von den Servern von Open Food Facts geladen.
 
 ### Offline-Paket (GitHub)
 
@@ -46,12 +48,24 @@ an Open Food Facts (nächster Abschnitt).
 
 ### Beiträge an Open Food Facts (freiwillig)
 
-Peaboo kann dir anbieten, fehlende Daten an Open Food Facts zu senden, etwa ein Foto der Zutatenliste, den
-Zutatentext oder das Land, in dem du ein Produkt gekauft hast. Das passiert **nur, wenn du es antippst**.
+Peaboo kann dir anbieten, fehlende Daten an Open Food Facts zu senden (bei Kosmetik an Open Beauty Facts),
+etwa ein Foto der Zutatenliste, den Zutatentext, Siegel, Nährwerte, das Land, in dem du ein Produkt gekauft
+hast, oder ein ganz neues Produkt. Das passiert **nur, wenn du es antippst**.
 Gesendet werden der Barcode, dein Beitrag und eine **zufällige Kennung dieser Installation** (keine
 Gerätekennung, kein Name, keine E-Mail). Die Kennung dient nur dazu, dass die Moderatoren von Open Food Facts
 Missbrauch einzelner Installationen unterbinden können. Beiträge werden in der öffentlichen Datenbank
 veröffentlicht, Fotos unter der freien Lizenz CC BY-SA 3.0.
+
+### Links zu anderen Seiten
+
+Einige Knöpfe öffnen Seiten anderer Anbieter in deinem Browser, etwa die Suche bei PETA (Tierversuche),
+Barnivore (Bier und Wein) oder den Discord-Server. Dafür gelten deren Datenschutzerklärungen; Peaboo überträgt
+dabei nur, was im Link steht, z. B. den Markennamen.
+
+### Statistik und Verlauf
+
+Die Statistik („Meine Statistik“) wird aus deinem Verlauf auf dem iPhone berechnet und nirgends hin gesendet.
+Teilst du sie oder ein Ergebnis als Bild, entscheidest du selbst, wohin.
 
 ### Kamera
 
