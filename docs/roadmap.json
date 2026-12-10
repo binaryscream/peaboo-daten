@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-09",
+  "stand": "2026-12-10",
   "einleitung": "Woran wir arbeiten und was geplant ist. Wünsche und Ideen gern im Discord.",
   "abschnitte": [
     {
@@ -54,6 +54,10 @@
       "titel": "Zuletzt erledigt",
       "symbol": "checkmark.circle",
       "eintraege": [
+        {
+          "titel": "Statistik und Teilen als Bild",
+          "text": "Unter Einstellungen → Meine Statistik siehst du, wie viele Produkte du geprüft hast und wie viele davon zu deiner Ernährung passen. Statistik und Ergebnisse teilst du als Bild."
+        },
         {
           "titel": "Tierversuchsfrei",
           "text": "Bei Kosmetik zeigt Peaboo, ob ein Tierversuchsfrei-Siegel (Leaping Bunny, PETA-Hase) oder eine solche Aufschrift eingetragen ist. Diese Siegel kannst du beim Ergänzen ankreuzen, und mit „Marke bei PETA nachsehen“ prüfst du die Marke."
