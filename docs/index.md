@@ -11,6 +11,8 @@ kurze Begründung da, etwa bei Gelatine, tierischem Lab, Karmin oder E-Nummern, 
 
 **Kostenlos, ohne Abo, ohne Konto, ohne Werbung, ohne Tracking – und das bleibt so.**
 
+**[Peaboo im App Store laden](https://apps.apple.com/de/app/peaboo-zutaten-scanner/id6841630689)**
+
 ## Was Peaboo kann
 
 - **Vegan, vegetarisch, ohne Ei, ohne Milch oder pescetarisch** – du wählst, Peaboo prüft die Zutatenliste.
