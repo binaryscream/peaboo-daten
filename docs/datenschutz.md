@@ -4,7 +4,7 @@ title: Datenschutzerklärung – Peaboo
 
 # Datenschutzerklärung für die App Peaboo
 
-Stand: 10. Dezember 2026
+Stand: 13. Dezember 2026
 
 ## Verantwortlicher
 
@@ -28,16 +28,19 @@ nur in den unten beschriebenen Fällen.
 Wenn du einen Barcode scannst oder eintippst, fragt Peaboo die Produktdaten bei **Open Food Facts** ab, einer
 freien, gemeinnützigen Lebensmitteldatenbank (Open Food Facts, Frankreich). Ist das Produkt Kosmetik, fragt
 Peaboo zusätzlich bei **Open Beauty Facts** an, der Kosmetik-Datenbank desselben Vereins. Übertragen wird
-**nur der Barcode**, bei der Suche nach Namen dein Suchbegriff.
+**nur der Barcode**, bei der Suche nach Namen dein Suchbegriff (je nach Auswahl an Open Food Facts oder Open
+Beauty Facts).
 Wie bei jedem Abruf im Internet erhält der Server dabei technisch deine IP-Adresse. Peaboo selbst speichert
 davon nichts. Siehe die [Datenschutzerklärung von Open Food Facts](https://world.openfoodfacts.org/privacy).
 
-Produktfotos und Siegel-Logos in der App werden direkt von den Servern von Open Food Facts geladen.
+Produktfotos und Siegel-Logos in der App werden direkt von den Servern von Open Food Facts und Open Beauty
+Facts geladen.
 
-### Offline-Paket (GitHub)
+### Offline-Paket und Roadmap (GitHub)
 
-Wenn du in den Einstellungen das Offline-Paket herunterlädst oder aktualisierst, wird es von **GitHub**
-(GitHub, Inc., USA) geladen, wo es öffentlich bereitliegt. Dabei erhält GitHub technisch deine IP-Adresse.
+Wenn du in der Einführung oder in den Einstellungen das Offline-Paket herunterlädst oder aktualisierst, wird es
+von **GitHub** (GitHub, Inc., USA) geladen, wo es öffentlich bereitliegt. Auch die Roadmap („woran wir
+arbeiten“) wird beim Öffnen von GitHub geladen. Dabei erhält GitHub technisch deine IP-Adresse.
 Siehe die [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
 ### Fotos von Zutatenlisten
@@ -53,7 +56,8 @@ etwa ein Foto der Zutatenliste, den Zutatentext, Siegel, Nährwerte, das Land, i
 hast, oder ein ganz neues Produkt. Das passiert **nur, wenn du es antippst**.
 Gesendet werden der Barcode, dein Beitrag und eine **zufällige Kennung dieser Installation** (keine
 Gerätekennung, kein Name, keine E-Mail). Die Kennung dient nur dazu, dass die Moderatoren von Open Food Facts
-Missbrauch einzelner Installationen unterbinden können. Beiträge werden in der öffentlichen Datenbank
+Missbrauch einzelner Installationen unterbinden können; sie wird dort zusammen mit dem Beitrag gespeichert
+und kann in der Bearbeitungshistorie des Produkts stehen. Beiträge werden in der öffentlichen Datenbank
 veröffentlicht, Fotos unter der freien Lizenz CC BY-SA 3.0.
 
 ### Links zu anderen Seiten
